@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feria Digital – El Progreso</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Sección Autenticación -->
+    <section id="auth" class="section">
+        <h2>Bienvenido a la Feria Digital</h2>
+        <form id="registerForm">
+            <h3>Registro</h3>
+            <input type="email" id="regEmail" placeholder="Correo" required>
+            <input type="password" id="regPassword" placeholder="Contraseña" required>
+            <button type="submit">Registrarse</button>
+        </form>
+
+        <form id="loginForm">
+            <h3>Login</h3>
+            <input type="email" id="loginEmail" placeholder="Correo" required>
+            <input type="password" id="loginPassword" placeholder="Contraseña" required>
+            <button type="submit">Iniciar sesión</button>
+        </form>
+
+        <p id="userStatus">No has iniciado sesión</p>
+    </section>
+
+    <!-- Contenido principal (oculto al inicio) -->
+    <div id="mainContent" style="display:none;">
+        <header>
+            <h1>Feria Digital – El Progreso</h1>
+            <p>Innovación, tradición y comunidad en un solo lugar.</p>
+            <p id="welcomeMessage"></p>
+            <button id="logoutBtn">Cerrar sesión</button>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="#cultivos">Cultivos / Productos</a></li>
+                <li><a href="#logros">Logros escolares</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <section id="cultivos" class="section">
+            <h2>Cultivos destacados</h2>
+            <div class="card">
+                <img src="img/cafe.jpeg" alt="Café orgánico">
+                <div class="card-texto">
+                    <h3>Café orgánico</h3>
+                    <p>Granos cultivados con prácticas sostenibles, aroma intenso y sabor balanceado.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/platanos.jpg" alt="Plátano criollo">
+                <div class="card-texto">
+                    <h3>Plátano criollo</h3>
+                    <p>Fresco y nutritivo, base de la alimentación local y de gran calidad.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="logros" class="section">
+            <h2>Logros escolares</h2>
+            <div class="card">
+                <img src="img/feria.jpg" alt="Feria de ciencias">
+                <div class="card-texto">
+                    <h3>Primer lugar en feria de ciencias</h3>
+                    <p>Reconocimiento regional por innovación y creatividad estudiantil.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/huerta.jpg" alt="Huerta escolar">
+                <div class="card-texto">
+                    <h3>Huerta escolar sostenible</h3>
+                    <p>Proyecto ecológico que promueve el aprendizaje y el cuidado del medio ambiente.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section">
+            <h2>Contacto</h2>
+            <form id="formContacto">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" required>
+                <br>
+                <label for="celular">Celular:</label>
+                <input type="text" id="celular" required>
+                <br>
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" required></textarea>
+                <br>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Feria Digital – El Progreso</p>
+        </footer>
+    </div>
+
+    <!-- Lógica externa -->
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
