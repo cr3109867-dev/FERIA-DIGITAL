@@ -1,0 +1,17 @@
+{
+    "name": "feria-digital",
+    "version": "1.0.0",
+    "main": "script.js",
+    "scripts": {
+
+        "start": "serve ."
+    },
+
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "devDependencies": {
+        "serve": "^14.2.6"
+    }
+}
